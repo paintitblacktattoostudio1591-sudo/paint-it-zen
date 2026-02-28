@@ -71,12 +71,18 @@ const BrandLockup = () => {
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          <div className="flex items-center gap-2" style={{ color: "hsl(var(--minimal-muted))" }}>
+          <a
+            href="https://maps.google.com/?q=Damian+Carmona+1145,+Col+San+Martin,+Guadalajara"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 hover:opacity-70 transition-opacity"
+            style={{ color: "hsl(var(--minimal-muted))" }}
+          >
             <MapPin size={14} strokeWidth={1} />
             <p className="text-minimal text-xs tracking-[0.15em]">
               C. Damián Carmona 1145, Guadalajara
             </p>
-          </div>
+          </a>
 
           <div className="flex items-center gap-2" style={{ color: "hsl(var(--minimal-muted))" }}>
             <Phone size={14} strokeWidth={1} />
@@ -93,7 +99,9 @@ const BrandLockup = () => {
           }`}
         >
           <a
-            href="tel:+523351274426"
+            href="https://wa.me/523351274426?text=Hola%2C%20quiero%20agendar%20una%20cita"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block border px-10 py-4 text-minimal text-xs tracking-[0.3em] transition-all duration-300 hover:bg-[hsl(var(--minimal-fg))] hover:text-[hsl(var(--minimal-bg))]"
             style={{
               color: "hsl(var(--minimal-fg))",

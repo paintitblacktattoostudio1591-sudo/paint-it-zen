@@ -30,24 +30,35 @@ const MinimalSection = () => {
 
       <div ref={ref} className="relative z-10 px-6 py-32 text-center max-w-2xl mx-auto">
         <div className="flex flex-col items-center gap-12">
-          {["Precisión.", "Diseño.", "Arte."].map((word, i) => (
-            <h2
-              key={word}
-              className={`text-minimal text-4xl sm:text-6xl md:text-7xl transition-all ease-out ${
-                visible
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-8"
-              }`}
-              style={{
-                color: "hsl(var(--minimal-fg))",
-                transitionDuration: "1s",
-                transitionDelay: `${i * 300}ms`,
-                fontWeight: 300,
-              }}
-            >
-              {word}
-            </h2>
-          ))}
+        {[
+            { word: "Precisión.", href: null },
+            { word: "Diseño.", href: null },
+            { word: "Arte.", href: "https://www.instagram.com/paintitblack_tattoo_studio/" },
+          ].map(({ word, href }, i) => {
+            const content = (
+              <h2
+                key={word}
+                className={`text-minimal text-4xl sm:text-6xl md:text-7xl transition-all ease-out ${
+                  visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                } ${href ? "cursor-pointer hover:opacity-70 transition-opacity" : ""}`}
+                style={{
+                  color: "hsl(var(--minimal-fg))",
+                  transitionDuration: "1s",
+                  transitionDelay: `${i * 300}ms`,
+                  fontWeight: 300,
+                }}
+              >
+                {word}
+              </h2>
+            );
+            return href ? (
+              <a key={word} href={href} target="_blank" rel="noopener noreferrer">
+                {content}
+              </a>
+            ) : (
+              content
+            );
+          })}
         </div>
 
         <div
