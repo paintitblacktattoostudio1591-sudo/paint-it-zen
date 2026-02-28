@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import minimalStudio from "@/assets/minimal-studio.webp";
 
 const MinimalSection = () => {
@@ -33,7 +34,7 @@ const MinimalSection = () => {
         {[
             { word: "Precisión.", href: null },
             { word: "Diseño.", href: null },
-            { word: "Arte.", href: "https://www.instagram.com/paintitblack_tattoo_studio/" },
+            { word: "Arte.", href: "/galeria" },
           ].map(({ word, href }, i) => {
             const content = (
               <h2
@@ -52,9 +53,9 @@ const MinimalSection = () => {
               </h2>
             );
             return href ? (
-              <a key={word} href={href} target="_blank" rel="noopener noreferrer">
+              <Link key={word} to={href}>
                 {content}
-              </a>
+              </Link>
             ) : (
               content
             );
