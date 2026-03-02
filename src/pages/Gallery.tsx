@@ -13,6 +13,12 @@ const images = [
   { src: "/gallery/helecho-3.jpg", alt: "Helecho botánico vista 3" },
   { src: "/gallery/helecho-4.jpg", alt: "Helecho botánico vista 4" },
   { src: "/gallery/hunab-ku.jpg", alt: "Hunab Ku símbolo maya" },
+  { src: "/gallery/selfcare-corazon.jpg", alt: "Self care con corazón y alambre de púas" },
+  { src: "/gallery/self.jpg", alt: "Self lettering rojo y negro" },
+  { src: "/gallery/care.jpg", alt: "Care lettering rojo y negro" },
+  { src: "/gallery/corazon.jpg", alt: "Corazón con alambre de púas" },
+  { src: "/gallery/cherry2.jpg", alt: "Cerezas fineline" },
+  { src: "/gallery/maguey.jpg", alt: "Maguey con número G-1106" },
 ];
 
 const Gallery = () => {
