@@ -4,6 +4,7 @@ import WhiteFlashTransition from "@/components/WhiteFlashTransition";
 import MinimalSection from "@/components/MinimalSection";
 import FacebookFeedSection from "@/components/FacebookFeedSection";
 import BrandLockup from "@/components/BrandLockup";
+import TattooAdvisorChat from "@/components/TattooAdvisorChat";
 
 const Index = () => {
   return (
@@ -14,6 +15,7 @@ const Index = () => {
       <MinimalSection />
       <FacebookFeedSection />
       <BrandLockup />
+      <TattooAdvisorChat />
     </main>
   );
 };
