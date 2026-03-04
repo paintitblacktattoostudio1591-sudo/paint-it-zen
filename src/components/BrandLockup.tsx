@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Phone, MapPin } from "lucide-react";
+import { Phone, MapPin, Facebook, Instagram, MessageCircle } from "lucide-react";
 
 const BrandLockup = () => {
   const [visible, setVisible] = useState(false);
@@ -90,7 +90,41 @@ const BrandLockup = () => {
               33 5127 4426
             </p>
           </div>
-        </div>
+          </div>
+
+          {/* Social Icons */}
+          <div className="flex items-center justify-center gap-6 mt-6">
+            <a
+              href="https://www.facebook.com/PaintItBlack.Tattoo.Studio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:opacity-70 transition-opacity"
+              style={{ color: "hsl(var(--minimal-muted))" }}
+              aria-label="Facebook"
+            >
+              <Facebook size={18} strokeWidth={1} />
+            </a>
+            <a
+              href="https://www.instagram.com/paintitblack.tattoo.studio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:opacity-70 transition-opacity"
+              style={{ color: "hsl(var(--minimal-muted))" }}
+              aria-label="Instagram"
+            >
+              <Instagram size={18} strokeWidth={1} />
+            </a>
+            <a
+              href="https://wa.me/523351274426?text=Hola%2C%20quiero%20agendar%20una%20cita"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:opacity-70 transition-opacity"
+              style={{ color: "hsl(var(--minimal-muted))" }}
+              aria-label="WhatsApp"
+            >
+              <MessageCircle size={18} strokeWidth={1} />
+            </a>
+          </div>
 
         {/* CTA */}
         <div
