@@ -1,1 +1,4 @@
 project_id = "ubwrgcltrqdjwagnnrwv"
+
+[functions.tattoo-advisor]
+verify_jwt = false
