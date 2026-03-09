@@ -35,11 +35,8 @@ const HeroSection = () => {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <h1 className="text-brutal text-center text-6xl sm:text-8xl md:text-9xl text-foreground mb-2">
-            PAINT IT
-          </h1>
           <h1 className="text-brutal text-center text-6xl sm:text-8xl md:text-9xl text-foreground">
-            BLACK
+            PAINT IT BLACK
           </h1>
         </div>
 
